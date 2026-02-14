@@ -1,0 +1,54 @@
+[
+  {
+    id: 101,
+    name: "Hydro Max Steel Bottle",
+    brand: "HydroMax",
+    capacity: "1 Liter",
+    material: "Stainless Steel",
+    price: 15.99,
+    color: "Black",
+    stock: 25
+  },
+  {
+    id: 102,
+    name: "EcoPure Plastic Bottle",
+    brand: "EcoPure",
+    capacity: "750 ml",
+    material: "BPA-Free Plastic",
+    price: 9.99,
+    color: "Blue",
+    stock: 40
+  },
+  {
+    id: 103,
+    name: "ChillMate Thermo Bottle",
+    brand: "ChillMate",
+    capacity: "500 ml",
+    material: "Double Wall Steel",
+    price: 19.99,
+    color: "Silver",
+    stock: 18
+  },
+  {
+    id: 104,
+    name: "SportX Gym Bottle",
+    brand: "SportX",
+    capacity: "1.5 Liter",
+    material: "Plastic",
+    price: 12.5,
+    color: "Red",
+    stock: 30
+  },
+  {
+    id: 105,
+    name: "PureGlass Water Bottle",
+    brand: "PureGlass",
+    capacity: "650 ml",
+    material: "Glass",
+    price: 14.75,
+    color: "Green",
+    stock: 12
+  }
+];
+
+console.log(waterBottles);
